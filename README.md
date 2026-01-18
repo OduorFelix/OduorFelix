@@ -7,7 +7,7 @@
 - 🔭 I'm an excellent MERN stack, Angular Engineer!
 - 🌱 I’m currently learning everything 🤣
 - 👯 I’m looking to collaborate with other software engineers
-- 🥅 2025 Goals: Contribute more to Open Source projects
+- 🥅 2026 Goals: Contribute more to Open Source projects
 - ⚡ Fun fact: I love MCU 🤣
 
 
