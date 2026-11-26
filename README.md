@@ -130,5 +130,5 @@ I'm always interested in discussing software engineering, emerging technologies,
 
 ---
 
-*Building software that solves real problems and delivers measurable impact.*
+*Happy Hunting 😄.*
 
